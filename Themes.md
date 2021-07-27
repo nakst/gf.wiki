@@ -25,7 +25,7 @@ codeNumber=C3F5D3
 codeOperator=F5D499
 codePreprocessor=F5F3D1
 selected=94BEFE
-selectedText=000000
+textSelected=000000
 ```
 
 ## Light
@@ -51,7 +51,7 @@ codeNumber=009C12
 codeOperator=1314DF
 codePreprocessor=976B5C
 selected=94BEFE
-selectedText=000000
+textSelected=000000
 ```
 
 ## Ice
@@ -77,7 +77,7 @@ codeNumber=0058F5
 codeOperator=720EE7
 codePreprocessor=900092
 selected=B5D0FE
-selectedText=000000
+textSelected=000000
 ```
 
 ## Lotus
@@ -103,5 +103,5 @@ codeNumber=C21140
 codeOperator=C76716
 codePreprocessor=7A7092
 selected=FEB5D0
-selectedText=000000
+textSelected=000000
 ```
