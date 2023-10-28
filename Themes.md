@@ -26,6 +26,8 @@ codeOperator=F5D499
 codePreprocessor=F5F3D1
 selected=94BEFE
 textSelected=000000
+accent1=F01231
+accent2=45F94E
 ```
 
 ## Light
@@ -52,6 +54,8 @@ codeOperator=1314DF
 codePreprocessor=976B5C
 selected=94BEFE
 textSelected=000000
+accent1=FF0000
+accent2=00FF00
 ```
 
 ## Ice
@@ -78,6 +82,8 @@ codeOperator=720EE7
 codePreprocessor=900092
 selected=B5D0FE
 textSelected=000000
+accent1=FF0000
+accent2=00FF00
 ```
 
 ## Lotus
@@ -104,6 +110,8 @@ codeOperator=C76716
 codePreprocessor=7A7092
 selected=FEB5D0
 textSelected=000000
+accent1=FF0000
+accent2=00FF00
 ```
 
 ## Hero
@@ -132,4 +140,6 @@ codePreprocessor=A0B8A0
 gaugeFilled=2CE342
 selected=3C3836
 textSelected=FFFFFF
+accent1=FF0000
+accent2=00FF00
 ```
