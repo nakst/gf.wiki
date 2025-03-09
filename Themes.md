@@ -29,6 +29,7 @@ textSelected=000000
 accent1=F01231
 accent2=45F94E
 ```
+![](https://github.com/user-attachments/assets/7eb26c69-2c1b-41d4-ab77-8a92c131513a)
 
 ## Light
 ```ini
@@ -58,6 +59,8 @@ accent1=FF0000
 accent2=00FF00
 ```
 
+![](https://github.com/user-attachments/assets/c3c96084-1fe1-47d4-8bd6-95a5616aba45)
+
 ## Ice
 ```ini
 [theme]
@@ -86,6 +89,8 @@ accent1=FF0000
 accent2=00FF00
 ```
 
+![](https://github.com/user-attachments/assets/f1c40057-b79f-44e8-9856-0782f4909ae8)
+
 ## Lotus
 ```ini
 [theme]
@@ -113,6 +118,8 @@ textSelected=000000
 accent1=FF0000
 accent2=00FF00
 ```
+
+![](https://github.com/user-attachments/assets/00de2990-3915-4759-9bed-f2b9533e2892)
 
 ## Hero
 ```ini
@@ -143,3 +150,5 @@ textSelected=FFFFFF
 accent1=FF0000
 accent2=00FF00
 ```
+
+![](https://github.com/user-attachments/assets/9282b11d-d254-4869-8169-cfc09b150965)
